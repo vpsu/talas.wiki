@@ -1,5 +1,5 @@
 * [[Технологии и оборудование|tools]]
 * [[Описание файлов|files]]
 * [[LaserTank API|api]]
-* [[Команды|commands]]
+* [[Команды Bluetooth|commands]]
 * [[Приложение для Android|app]]
