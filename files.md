@@ -16,6 +16,6 @@
     * [`talas.aia`](https://github.com/vpsu/talas/blob/master/android/talas.aia) — проект [MIT App Inventor 2](http://appinventor.mit.edu/) (приложение для Android)
 * [`pcb/`](https://github.com/vpsu/talas/blob/master/pcb) — печатные платы
 * [`resources/`](https://github.com/vpsu/talas/blob/master/resources) — ресурсы для приложений (картинки, звуки и т. п.)
-* [`docs/`](https://github.com/vpsu/talas/blob/master/docs) — документация
+* [`docs/`](https://github.com/vpsu/talas/blob/master/docs) — [документация](https://vpsu.github.io/talas/)
 * [`Doxyfile`](https://github.com/vpsu/talas/blob/master/Doxyfile) — настройки [Doxygen](http://www.stack.nl/~dimitri/doxygen/)
 * [`README.md`](https://github.com/vpsu/talas/blob/master/README.md) — описание проекта
